@@ -1,0 +1,95 @@
+#[discovered identifier name tags dates size]
+co.anilist://media/159972 <=> net.myanimelist://manga/156767
+
+#[discovered identifier name dates size]
+co.anilist://media/204292 :: chapter(chapter=1..22) <=> net.myanimelist://manga/169495 :: chapter(chapter=1..22)
+
+#[discovered identifier name dates size]
+co.anilist://media/146658 :: chapter(chapter=1..66) <=> net.myanimelist://manga/186310 :: chapter(chapter=1..66)
+
+#[discovered identifier name dates size]
+co.anilist://media/112533 <=> net.myanimelist://manga/101690
+
+#[discovered identifier name dates]
+co.anilist://media/48700 :: chapter(chapter=1) <=> net.myanimelist://manga/18700 :: chapter(chapter=1)
+
+#[discovered identifier name dates]
+co.anilist://media/156959 <=> net.myanimelist://manga/158627
+
+#[discovered identifier name dates size]
+co.anilist://media/112533 :: volume(volume=1..2) <=> net.myanimelist://manga/101690 :: volume(volume=1..2)
+
+#[discovered identifier name dates size]
+co.anilist://media/155446 <=> net.myanimelist://manga/148295
+
+#[discovered identifier name dates size]
+co.anilist://media/146658 <=> net.myanimelist://manga/186310
+
+#[discovered identifier name dates size]
+co.anilist://media/204292 :: volume(volume=1..3) <=> net.myanimelist://manga/169495 :: volume(volume=1..3)
+
+#[discovered identifier name dates]
+co.anilist://media/129209 <=> net.myanimelist://manga/148484
+
+#[discovered identifier name]
+co.anilist://media/34501 :: chapter(chapter=1..4) <=> net.myanimelist://manga/4501 :: chapter(chapter=1..4)
+
+#[discovered identifier name dates]
+co.anilist://media/47931 <=> net.myanimelist://manga/17931
+
+#[discovered identifier name dates]
+co.anilist://media/100610 <=> net.myanimelist://manga/106844
+
+#[discovered identifier name dates size]
+co.anilist://media/204292 <=> net.myanimelist://manga/169495
+
+#[discovered identifier name]
+co.anilist://media/34501 <=> net.myanimelist://manga/4501
+
+#[discovered identifier name dates size]
+co.anilist://media/191047 <=> net.myanimelist://manga/167388
+
+#[discovered identifier name dates size]
+co.anilist://media/112533 :: chapter(chapter=1..11) <=> net.myanimelist://manga/101690 :: chapter(chapter=1..11)
+
+#[discovered identifier name dates size]
+co.anilist://media/155446 :: volume(volume=1..2) <=> net.myanimelist://manga/148295 :: volume(volume=1..2)
+
+#[discovered identifier name]
+co.anilist://media/34501 :: volume(volume=1) <=> net.myanimelist://manga/4501 :: volume(volume=1)
+
+#[discovered identifier name tags dates size]
+co.anilist://media/159972 :: chapter(chapter=1..10) <=> net.myanimelist://manga/156767 :: chapter(chapter=1..10)
+
+#[discovered identifier name dates]
+co.anilist://media/184254 :: volume(volume=1..) <=> net.myanimelist://manga/180818 :: volume(volume=1..)
+
+#[discovered identifier name]
+co.anilist://media/45806 :: volume(volume=1..3) <=> net.myanimelist://manga/15806 :: volume(volume=1..3)
+
+#[discovered identifier name dates]
+co.anilist://media/47931 :: volume(volume=1..11) <=> net.myanimelist://manga/17931 :: volume(volume=1..11)
+
+#[discovered identifier name dates]
+co.anilist://media/184254 :: chapter(chapter=1..) <=> net.myanimelist://manga/180818 :: chapter(chapter=1..)
+
+#[discovered identifier name dates size]
+co.anilist://media/191047 :: chapter(chapter=1..54) <=> net.myanimelist://manga/167388 :: chapter(chapter=1..54)
+
+#[discovered identifier name dates]
+co.anilist://media/184254 <=> net.myanimelist://manga/180818
+
+#[discovered identifier name dates]
+co.anilist://media/95923 <=> net.myanimelist://manga/92689
+
+#[discovered identifier name tags dates size]
+co.anilist://media/159972 :: volume(volume=1) <=> net.myanimelist://manga/156767 :: volume(volume=1)
+
+#[discovered identifier name]
+co.anilist://media/45806 <=> net.myanimelist://manga/15806
+
+#[discovered identifier name dates size]
+co.anilist://media/155446 :: chapter(chapter=1..10) <=> net.myanimelist://manga/148295 :: chapter(chapter=1..10)
+
+#[discovered identifier name dates]
+co.anilist://media/48700 <=> net.myanimelist://manga/18700

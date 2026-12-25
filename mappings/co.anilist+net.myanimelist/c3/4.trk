@@ -1,0 +1,95 @@
+#[discovered identifier name size]
+co.anilist://media/30631 <=> net.myanimelist://manga/631
+
+#[discovered identifier name dates size]
+co.anilist://media/31764 :: volume(volume=1) <=> net.myanimelist://manga/1764 :: volume(volume=1)
+
+#[discovered identifier name]
+co.anilist://media/31021 :: chapter(chapter=1..) <=> net.myanimelist://manga/1021 :: chapter(chapter=1..)
+
+#[discovered identifier name dates]
+co.anilist://media/178202 :: volume(volume=1..11) <=> net.myanimelist://manga/171196 :: volume(volume=1..11)
+
+#[discovered identifier name dates]
+co.anilist://media/99958 :: volume(volume=1) <=> net.myanimelist://manga/105900 :: volume(volume=1)
+
+#[discovered identifier name size]
+co.anilist://media/30631 :: volume(volume=1..11) <=> net.myanimelist://manga/631 :: volume(volume=1..11)
+
+#[discovered identifier name dates size]
+co.anilist://media/115346 <=> net.myanimelist://manga/131033
+
+#[discovered identifier name dates]
+co.anilist://media/202372 :: volume(volume=1..) <=> net.myanimelist://manga/188640 :: volume(volume=1..)
+
+#[discovered identifier name size]
+co.anilist://media/50602 :: volume(volume=1..3) <=> net.myanimelist://manga/20602 :: volume(volume=1..3)
+
+#[discovered identifier name]
+co.anilist://media/75747 <=> net.myanimelist://manga/45747
+
+#[discovered identifier name dates size]
+co.anilist://media/85706 :: chapter(chapter=1..39) <=> net.myanimelist://manga/80711 :: chapter(chapter=1..39)
+
+#[discovered identifier name]
+co.anilist://media/31021 <=> net.myanimelist://manga/1021
+
+#[discovered identifier name dates size]
+co.anilist://media/84739 <=> net.myanimelist://manga/54739
+
+#[discovered identifier name dates]
+co.anilist://media/178202 <=> net.myanimelist://manga/171196
+
+#[discovered identifier name dates]
+co.anilist://media/202372 <=> net.myanimelist://manga/188640
+
+#[discovered identifier name size]
+co.anilist://media/86050 :: chapter(chapter=1..18) <=> net.myanimelist://manga/86253 :: chapter(chapter=1..18)
+
+#[discovered identifier name dates size]
+co.anilist://media/115346 :: chapter(chapter=1..34) <=> net.myanimelist://manga/131033 :: chapter(chapter=1..34)
+
+#[discovered identifier name dates size]
+co.anilist://media/84739 :: chapter(chapter=1..16) <=> net.myanimelist://manga/54739 :: chapter(chapter=1..16)
+
+#[discovered identifier name dates]
+co.anilist://media/99958 <=> net.myanimelist://manga/105900
+
+#[discovered identifier name size]
+co.anilist://media/50602 :: chapter(chapter=1..17) <=> net.myanimelist://manga/20602 :: chapter(chapter=1..17)
+
+#[discovered identifier name dates size]
+co.anilist://media/31764 :: chapter(chapter=1..11) <=> net.myanimelist://manga/1764 :: chapter(chapter=1..11)
+
+#[discovered identifier name]
+co.anilist://media/75747 :: volume(volume=1) <=> net.myanimelist://manga/45747 :: volume(volume=1)
+
+#[discovered identifier name dates]
+co.anilist://media/202372 :: chapter(chapter=1..) <=> net.myanimelist://manga/188640 :: chapter(chapter=1..)
+
+#[discovered identifier name dates size]
+co.anilist://media/85706 <=> net.myanimelist://manga/80711
+
+#[discovered identifier name size]
+co.anilist://media/86050 :: volume(volume=1..3) <=> net.myanimelist://manga/86253 :: volume(volume=1..3)
+
+#[discovered identifier name size]
+co.anilist://media/50602 <=> net.myanimelist://manga/20602
+
+#[discovered identifier name size]
+co.anilist://media/86050 <=> net.myanimelist://manga/86253
+
+#[discovered identifier name dates size]
+co.anilist://media/31764 <=> net.myanimelist://manga/1764
+
+#[discovered identifier name dates size]
+co.anilist://media/85706 :: volume(volume=1..4) <=> net.myanimelist://manga/80711 :: volume(volume=1..4)
+
+#[discovered identifier name dates]
+co.anilist://media/96961 <=> net.myanimelist://manga/97168
+
+#[discovered identifier name dates size]
+co.anilist://media/115346 :: volume(volume=1..4) <=> net.myanimelist://manga/131033 :: volume(volume=1..4)
+
+#[discovered identifier name dates size]
+co.anilist://media/84739 :: volume(volume=1..4) <=> net.myanimelist://manga/54739 :: volume(volume=1..4)

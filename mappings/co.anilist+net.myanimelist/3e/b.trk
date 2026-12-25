@@ -1,0 +1,161 @@
+#[discovered identifier name]
+co.anilist://media/47433 :: volume(volume=1) <=> net.myanimelist://manga/17433 :: volume(volume=1)
+
+#[discovered identifier name dates size]
+co.anilist://media/98177 <=> net.myanimelist://manga/73639
+
+#[discovered identifier name size]
+co.anilist://media/42234 <=> net.myanimelist://manga/12234
+
+#[discovered identifier name dates size]
+co.anilist://media/75135 :: chapter(chapter=1..6) <=> net.myanimelist://manga/45135 :: chapter(chapter=1..6)
+
+#[discovered identifier name dates]
+co.anilist://media/189939 <=> net.myanimelist://manga/107586
+
+#[discovered identifier name size]
+co.anilist://media/163505 <=> net.myanimelist://manga/161395
+
+#[discovered identifier name size]
+co.anilist://media/53520 :: chapter(chapter=1..23) <=> net.myanimelist://manga/23520 :: chapter(chapter=1..23)
+
+#[discovered identifier name dates]
+co.anilist://media/202349 :: chapter(chapter=1..) <=> net.myanimelist://manga/191530 :: chapter(chapter=1..)
+
+#[discovered identifier name]
+co.anilist://media/31197 <=> net.myanimelist://manga/1197
+
+#[discovered identifier name dates size]
+co.anilist://media/75135 :: volume(volume=1) <=> net.myanimelist://manga/45135 :: volume(volume=1)
+
+#[discovered identifier name dates size]
+co.anilist://media/98177 :: volume(volume=1..4) <=> net.myanimelist://manga/73639 :: volume(volume=1..4)
+
+#[discovered identifier name]
+co.anilist://media/44820 :: chapter(chapter=1..4) <=> net.myanimelist://manga/14820 :: chapter(chapter=1..4)
+
+#[discovered identifier name dates size]
+co.anilist://media/98177 :: chapter(chapter=1..38) <=> net.myanimelist://manga/73639 :: chapter(chapter=1..38)
+
+#[discovered identifier name size]
+co.anilist://media/44578 :: volume(volume=1..5) <=> net.myanimelist://manga/14578 :: volume(volume=1..5)
+
+#[discovered identifier name dates size]
+co.anilist://media/75135 <=> net.myanimelist://manga/45135
+
+#[discovered identifier name dates]
+co.anilist://media/137302 :: chapter(chapter=1..) <=> net.myanimelist://manga/154340 :: chapter(chapter=1..)
+
+#[discovered identifier name dates size]
+co.anilist://media/94443 :: chapter(chapter=1..16) <=> net.myanimelist://manga/87713 :: chapter(chapter=1..16)
+
+#[discovered identifier name tags dates]
+co.anilist://media/44420 <=> net.myanimelist://manga/14420
+
+#[discovered identifier name dates]
+co.anilist://media/172925 :: volume(volume=1..) <=> net.myanimelist://manga/166278 :: volume(volume=1..)
+
+#[discovered identifier name size]
+co.anilist://media/95129 :: volume(volume=1) <=> net.myanimelist://manga/89825 :: volume(volume=1)
+
+#[discovered identifier name dates]
+co.anilist://media/172925 <=> net.myanimelist://manga/166278
+
+#[discovered identifier name dates size]
+co.anilist://media/94443 :: volume(volume=1..3) <=> net.myanimelist://manga/87713 :: volume(volume=1..3)
+
+#[discovered identifier name dates]
+co.anilist://media/137302 :: volume(volume=1..) <=> net.myanimelist://manga/154340 :: volume(volume=1..)
+
+#[discovered identifier name]
+co.anilist://media/31197 :: volume(volume=1..3) <=> net.myanimelist://manga/1197 :: volume(volume=1..3)
+
+#[discovered identifier name dates]
+co.anilist://media/159707 :: chapter(chapter=1..19) <=> net.myanimelist://manga/155031 :: chapter(chapter=1..19)
+
+#[discovered identifier name dates size]
+co.anilist://media/196911 :: chapter(chapter=1..6) <=> net.myanimelist://manga/186452 :: chapter(chapter=1..6)
+
+#[discovered identifier name dates]
+co.anilist://media/159707 <=> net.myanimelist://manga/155031
+
+#[discovered identifier name]
+co.anilist://media/47433 <=> net.myanimelist://manga/17433
+
+#[discovered identifier name dates]
+co.anilist://media/137302 <=> net.myanimelist://manga/154340
+
+#[discovered identifier name size]
+co.anilist://media/53520 :: volume(volume=1..2) <=> net.myanimelist://manga/23520 :: volume(volume=1..2)
+
+#[discovered identifier name size]
+co.anilist://media/163505 :: chapter(chapter=1..18) <=> net.myanimelist://manga/161395 :: chapter(chapter=1..18)
+
+#[discovered identifier name dates]
+co.anilist://media/202349 <=> net.myanimelist://manga/191530
+
+#[discovered identifier name dates]
+co.anilist://media/121125 :: chapter(chapter=1..) <=> net.myanimelist://manga/94834 :: chapter(chapter=1..)
+
+#[discovered identifier name dates]
+co.anilist://media/172925 :: chapter(chapter=1..) <=> net.myanimelist://manga/166278 :: chapter(chapter=1..)
+
+#[discovered identifier name dates size]
+co.anilist://media/60353 <=> net.myanimelist://manga/30353
+
+#[discovered identifier name size]
+co.anilist://media/42234 :: volume(volume=1) <=> net.myanimelist://manga/12234 :: volume(volume=1)
+
+#[discovered identifier name dates size]
+co.anilist://media/196911 <=> net.myanimelist://manga/186452
+
+#[discovered identifier name size]
+co.anilist://media/95129 <=> net.myanimelist://manga/89825
+
+#[discovered identifier name dates]
+co.anilist://media/159707 :: volume(volume=1..2) <=> net.myanimelist://manga/155031 :: volume(volume=1..2)
+
+#[discovered identifier name dates]
+co.anilist://media/202349 :: volume(volume=1..) <=> net.myanimelist://manga/191530 :: volume(volume=1..)
+
+#[discovered identifier name size]
+co.anilist://media/44578 <=> net.myanimelist://manga/14578
+
+#[discovered identifier name dates size]
+co.anilist://media/94443 <=> net.myanimelist://manga/87713
+
+#[discovered identifier name size]
+co.anilist://media/53520 <=> net.myanimelist://manga/23520
+
+#[discovered identifier name]
+co.anilist://media/44820 <=> net.myanimelist://manga/14820
+
+#[discovered identifier name dates]
+co.anilist://media/121125 <=> net.myanimelist://manga/94834
+
+#[discovered identifier name dates]
+co.anilist://media/121125 :: volume(volume=1..) <=> net.myanimelist://manga/94834 :: volume(volume=1..)
+
+#[discovered identifier name]
+co.anilist://media/44820 :: volume(volume=1) <=> net.myanimelist://manga/14820 :: volume(volume=1)
+
+#[discovered identifier name]
+co.anilist://media/47433 :: chapter(chapter=1..3) <=> net.myanimelist://manga/17433 :: chapter(chapter=1..3)
+
+#[discovered identifier name size]
+co.anilist://media/95129 :: chapter(chapter=1..6) <=> net.myanimelist://manga/89825 :: chapter(chapter=1..6)
+
+#[discovered identifier name size]
+co.anilist://media/42234 :: chapter(chapter=1..8) <=> net.myanimelist://manga/12234 :: chapter(chapter=1..8)
+
+#[discovered identifier name dates size]
+co.anilist://media/60353 :: volume(volume=1..5) <=> net.myanimelist://manga/30353 :: volume(volume=1..5)
+
+#[discovered identifier name dates size]
+co.anilist://media/60353 :: chapter(chapter=1..60) <=> net.myanimelist://manga/30353 :: chapter(chapter=1..60)
+
+#[discovered identifier name size]
+co.anilist://media/163505 :: volume(volume=1) <=> net.myanimelist://manga/161395 :: volume(volume=1)
+
+#[discovered identifier name dates]
+co.anilist://media/189939 :: chapter(chapter=1..2) <=> net.myanimelist://manga/107586 :: chapter(chapter=1..2)

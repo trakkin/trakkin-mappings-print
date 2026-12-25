@@ -1,0 +1,95 @@
+#[discovered identifier name size]
+co.anilist://media/121271 <=> net.myanimelist://manga/92100
+
+#[discovered name tags dates size]
+co.anilist://media/179945 :: volume(volume=1) <=> net.myanimelist://manga/83165 :: volume(volume=1)
+
+#[discovered identifier name dates size]
+co.anilist://media/187141 <=> net.myanimelist://manga/176011
+
+#[discovered identifier name size]
+co.anilist://media/121271 :: volume(volume=1) <=> net.myanimelist://manga/92100 :: volume(volume=1)
+
+#[discovered identifier name dates size]
+co.anilist://media/90924 :: chapter(chapter=1..5) <=> net.myanimelist://manga/68989 :: chapter(chapter=1..5)
+
+#[discovered identifier name dates]
+co.anilist://media/34907 <=> net.myanimelist://manga/4907
+
+#[discovered identifier name size]
+co.anilist://media/89943 :: volume(volume=1) <=> net.myanimelist://manga/64261 :: volume(volume=1)
+
+#[discovered identifier name dates]
+co.anilist://media/152563 <=> net.myanimelist://manga/156111
+
+#[discovered identifier name size]
+co.anilist://media/95778 <=> net.myanimelist://manga/92126
+
+#[discovered name tags dates size]
+co.anilist://media/179945 :: chapter(chapter=1..7) <=> net.myanimelist://manga/83165 :: chapter(chapter=1..7)
+
+#[discovered identifier name dates size]
+co.anilist://media/90924 <=> net.myanimelist://manga/68989
+
+#[discovered identifier name dates]
+co.anilist://media/152618 <=> net.myanimelist://manga/186650
+
+#[discovered identifier name dates size]
+co.anilist://media/193980 :: volume(volume=1..3) <=> net.myanimelist://manga/195295 :: volume(volume=1..3)
+
+#[discovered identifier name dates size]
+co.anilist://media/187141 :: chapter(chapter=1..5) <=> net.myanimelist://manga/176011 :: chapter(chapter=1..5)
+
+#[discovered identifier name size]
+co.anilist://media/89943 <=> net.myanimelist://manga/64261
+
+#[discovered identifier name dates size]
+co.anilist://media/105622 :: volume(volume=1..4) <=> net.myanimelist://manga/157879 :: volume(volume=1..4)
+
+#[discovered identifier name dates]
+co.anilist://media/188199 :: volume(volume=1..) <=> net.myanimelist://manga/180210 :: volume(volume=1..)
+
+#[discovered identifier name size]
+co.anilist://media/89943 :: chapter(chapter=1..7) <=> net.myanimelist://manga/64261 :: chapter(chapter=1..7)
+
+#[discovered name tags dates size]
+co.anilist://media/179945 <=> net.myanimelist://manga/83165
+
+#[discovered identifier name dates]
+co.anilist://media/34907 :: volume(volume=1..2) <=> net.myanimelist://manga/4907 :: volume(volume=1..2)
+
+#[discovered identifier name size]
+co.anilist://media/95778 :: chapter(chapter=1..10) <=> net.myanimelist://manga/92126 :: chapter(chapter=1..10)
+
+#[discovered identifier name dates size]
+co.anilist://media/105622 <=> net.myanimelist://manga/157879
+
+#[discovered identifier name dates size]
+co.anilist://media/193980 <=> net.myanimelist://manga/195295
+
+#[discovered identifier name dates]
+co.anilist://media/78427 <=> net.myanimelist://manga/48427
+
+#[discovered identifier name dates size]
+co.anilist://media/90924 :: volume(volume=1) <=> net.myanimelist://manga/68989 :: volume(volume=1)
+
+#[discovered identifier name dates]
+co.anilist://media/188199 <=> net.myanimelist://manga/180210
+
+#[discovered identifier name dates]
+co.anilist://media/188199 :: chapter(chapter=1..) <=> net.myanimelist://manga/180210 :: chapter(chapter=1..)
+
+#[discovered name tags dates]
+co.anilist://media/220166 <=> net.myanimelist://manga/197062
+
+#[discovered identifier name dates size]
+co.anilist://media/193980 :: chapter(chapter=1..35) <=> net.myanimelist://manga/195295 :: chapter(chapter=1..35)
+
+#[discovered identifier name dates size]
+co.anilist://media/105622 :: chapter(chapter=1..25) <=> net.myanimelist://manga/157879 :: chapter(chapter=1..25)
+
+#[discovered identifier name size]
+co.anilist://media/121271 :: chapter(chapter=1..13) <=> net.myanimelist://manga/92100 :: chapter(chapter=1..13)
+
+#[discovered name tags dates]
+co.anilist://media/220166 :: chapter(chapter=1..8) <=> net.myanimelist://manga/197062 :: chapter(chapter=1..8)

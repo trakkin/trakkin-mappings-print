@@ -1,0 +1,47 @@
+#[discovered identifier name dates size]
+co.anilist://media/118623 :: chapter(chapter=1..25) <=> net.myanimelist://manga/135687 :: chapter(chapter=1..25)
+
+#[discovered identifier name dates size]
+co.anilist://media/93685 <=> net.myanimelist://manga/85053
+
+#[discovered identifier name dates]
+co.anilist://media/136690 <=> net.myanimelist://manga/138799
+
+#[discovered identifier name dates size]
+co.anilist://media/118623 :: volume(volume=1..3) <=> net.myanimelist://manga/135687 :: volume(volume=1..3)
+
+#[discovered identifier name dates size]
+co.anilist://media/118623 <=> net.myanimelist://manga/135687
+
+#[discovered name dates]
+co.anilist://media/201780 :: volume(volume=1) <=> net.myanimelist://manga/188351 :: volume(volume=1)
+
+#[discovered identifier name dates size]
+co.anilist://media/54657 <=> net.myanimelist://manga/24657
+
+#[discovered identifier name dates size]
+co.anilist://media/93685 :: chapter(chapter=1..10) <=> net.myanimelist://manga/85053 :: chapter(chapter=1..10)
+
+#[discovered identifier name dates]
+co.anilist://media/44563 :: chapter(chapter=1) <=> net.myanimelist://manga/14563 :: chapter(chapter=1)
+
+#[discovered identifier name dates size]
+co.anilist://media/93685 :: volume(volume=1) <=> net.myanimelist://manga/85053 :: volume(volume=1)
+
+#[discovered name dates]
+co.anilist://media/201780 :: chapter(chapter=1..3) <=> net.myanimelist://manga/188351 :: chapter(chapter=1..3)
+
+#[discovered identifier name dates]
+co.anilist://media/136690 :: chapter(chapter=1) <=> net.myanimelist://manga/138799 :: chapter(chapter=1)
+
+#[discovered identifier name dates]
+net.myanimelist://manga/14563 <=> co.anilist://media/44563 :: chapter(chapter=1)
+
+#[discovered identifier name dates size]
+co.anilist://media/54657 :: volume(volume=1..6) <=> net.myanimelist://manga/24657 :: volume(volume=1..6)
+
+#[discovered name dates]
+co.anilist://media/201780 <=> net.myanimelist://manga/188351
+
+#[discovered identifier name dates]
+co.anilist://media/44563 <=> net.myanimelist://manga/14563
